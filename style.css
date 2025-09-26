@@ -7,12 +7,12 @@
 
 :root {
     --transparent-backgroung: rgba(0, 0, 0, 0.5);
-
+    --main-color: #f9fafb;
     --Btn-green: #596D48;
 
     --input-default: #E5E7EB;
     --input-invalid: red;
-    --input-focus-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+    --input-focus-shadow: 0 0 5px rgba(0, 41, 129, 0.9);
 }
 
 
@@ -94,15 +94,19 @@ h6 {
 
 body {
     display: flex;
-    height: 100vh;
+    font-family: 'Roboto', sans-serif;
 }
+
+/* -------------------------------------------------------------------------- */
+/*                                  ASIDE DIV                                 */
+/* -------------------------------------------------------------------------- */
 
 .aside-div {
     background-image: url(assets/images/halie-west-25xggax4bSA-unsplash.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    padding-top: 7rem;
+    padding-top: 9rem;
     width: 30%;
 }
 
@@ -122,4 +126,97 @@ body {
 .aside-div h1 {
     font-family: 'Norse';
     font-size: 5rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/*                                  MAIN DIV                                  */
+/* -------------------------------------------------------------------------- */
+
+.main-div {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: var(--main-color);
+    margin-bottom: 5rem;
+}
+
+
+.main-paragraph {
+    width: 60%;
+    line-height: 1.5rem;
+
+}
+
+.main-paragraph,
+.second-paragraph {
+    padding-left: 3rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background-color: white;
+    padding-top: 1rem;
+    padding-left: 3rem;
+    padding-bottom: 3rem;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.div-1,
+.div-2,
+.div-3 {
+    display: flex;
+    gap: 4rem;
+}
+
+label {
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .1rem;
+}
+
+input {
+    font-family: 'Roboto', sans-serif;
+    ;
+    width: 17rem;
+    outline: none;
+    padding-left: .5rem;
+    font-weight: 500;
+    border: 1px solid var(--input-default);
+}
+
+input:focus {
+    border: none;
+    box-shadow: var(--input-focus-shadow);
+}
+
+input[type="password"]:invalid {
+    border: 1px solid var(--input-invalid);
+}
+
+.btn {
+    background-color: var(--Btn-green);
+    padding: .4rem 2.5rem;
+    margin-left: 3rem;
+    margin-bottom: 2rem;
+    color: white;
+    border-radius: .5rem;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.login {
+    margin-left: 3rem;
+    font-weight: 600;
+}
+
+.login a {
+    text-decoration: none;
+    color: black;
 }

@@ -3,3 +3,12 @@
     src: url(assets/fonts/Norse-Bold.otf);
 }
 
+:root {
+    --transparent-backgroung : rgba(0,0,0,0.5);
+
+    --Btn-green : #596D48;
+
+    --input-default : #E5E7EB;
+    --input-invalid : red;
+    --input-focus-shadow : 0 0 5px rgba(37, 99, 235, 0.5);
+}
